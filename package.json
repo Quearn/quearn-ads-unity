@@ -1,6 +1,6 @@
 {
   "name": "com.quearn.ads",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Quearn Ads",
   "description": "Banner, interstitial and rewarded ads from the Quearn publisher network for Android, iOS and WebGL games.",
   "unity": "2021.3",

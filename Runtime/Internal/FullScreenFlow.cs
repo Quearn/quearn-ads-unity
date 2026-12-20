@@ -68,7 +68,9 @@ namespace Quearn.Ads.Internal
                 yield return Net.Serve(unit, null, 0, 0, null, r => sr = r);
                 if (sr.Ad == null) { res.Reason = sr.Reason; Finish(done, res); yield break; }
                 var ad = sr.Ad;
-                if (rewarded != (ad.Format == "rewarded") || (rewarded && !ad.HasReward)) { res.Reason = "wrong_format"; Finish(done, res); yield break; }
+                // A rewarded unit answers with a reward (its test ads come as format "native" with one); any other unit has none.
+                bool rewardedAd = ad.HasReward || ad.Format == "rewarded";
+                if (rewarded != rewardedAd || (rewarded && !ad.HasReward)) { res.Reason = "wrong_format"; Finish(done, res); yield break; }
 
                 // Load the media first: nothing is drawn (and no impression sent) for an ad that cannot be shown.
                 Texture2D poster = null, pic = null;

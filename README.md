@@ -11,17 +11,18 @@ Banner, interstitial and rewarded ads from the Quearn publisher network. Android
 Window → Package Manager → **+** → **Add package from git URL…** → paste
 
 ```
-https://github.com/Quearn/quearn-ads-unity.git#1.0.0
+https://github.com/Quearn/quearn-ads-unity.git#1.0.1
 ```
 
 or add this line to `dependencies` in your project's `Packages/manifest.json`:
 
 ```json
-"com.quearn.ads": "https://github.com/Quearn/quearn-ads-unity.git#1.0.0"
+"com.quearn.ads": "https://github.com/Quearn/quearn-ads-unity.git#1.0.1"
 ```
 
-(Unity needs Git installed for this.) Without Git: **Add package from tarball…** with
-https://quearn.com/net/downloads/quearn-ads-unity-1.0.0.tgz.
+(Unity needs Git installed for this.) Without Git: download the source zip of the latest release from
+https://github.com/Quearn/quearn-ads-unity/releases, unzip it somewhere permanent and choose **Add package from disk…**
+(pick its `package.json`).
 
 The demo script is under Package Manager → Quearn Ads → **Samples** → **Import**.
 
@@ -78,7 +79,7 @@ QuearnAds.AfterAd  = () => myGame.Resume();
 ## Platforms
 
 - **Android and iOS**: the package talks to quearn.com with UnityWebRequest and draws ads on a uGUI overlay canvas
-  built in code (no prefabs). It sends its own User-Agent (`… QuearnSDK/1.0.0 (Unity)`). Pictures must be PNG or JPEG;
+  built in code (no prefabs). It sends its own User-Agent (`… QuearnSDK/1.0.1 (Unity)`). Pictures must be PNG or JPEG;
   other types are skipped.
 - **WebGL**: calls `https://quearn.com/net/v1/games.js` (loaded for you) through `Plugins/WebGL/QuearnGames.jslib`.
   The page needs to be served from the domain of your web property.

@@ -11,7 +11,7 @@ namespace Quearn.Ads
     /// </summary>
     public static class QuearnAds
     {
-        public const string SdkVersion = "1.0.0";
+        public const string SdkVersion = "1.0.1";
         public const string SdkName = "unity-" + SdkVersion;
 
         static readonly Regex PublisherRe = new Regex(@"^qpub-\d{16}$");
