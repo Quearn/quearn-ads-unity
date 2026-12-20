@@ -1,0 +1,14 @@
+{
+  "name": "Quearn.Ads",
+  "rootNamespace": "Quearn.Ads",
+  "references": [ "UnityEngine.UI" ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

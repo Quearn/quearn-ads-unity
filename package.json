@@ -1,0 +1,35 @@
+{
+  "name": "com.quearn.ads",
+  "version": "1.0.0",
+  "displayName": "Quearn Ads",
+  "description": "Banner, interstitial and rewarded ads from the Quearn publisher network for Android, iOS and WebGL games.",
+  "unity": "2021.3",
+  "documentationUrl": "https://quearn.com/advertise/publishers/integrations/unity/",
+  "changelogUrl": "https://github.com/Quearn/quearn-ads-unity/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/Quearn/quearn-ads-unity/blob/main/LICENSE.md",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Quearn/quearn-ads-unity.git"
+  },
+  "keywords": ["ads", "quearn", "monetization", "rewarded", "interstitial", "banner"],
+  "author": {
+    "name": "Quearn",
+    "url": "https://quearn.com"
+  },
+  "dependencies": {
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.modules.imageconversion": "1.0.0",
+    "com.unity.modules.ui": "1.0.0",
+    "com.unity.modules.unitywebrequest": "1.0.0",
+    "com.unity.modules.unitywebrequesttexture": "1.0.0",
+    "com.unity.modules.video": "1.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "Demo scene script",
+      "description": "One MonoBehaviour with buttons that show a banner, an interstitial and a rewarded ad.",
+      "path": "Samples~/Demo"
+    }
+  ]
+}

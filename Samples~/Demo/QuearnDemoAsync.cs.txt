@@ -1,0 +1,5 @@
+// The same calls with async/await:
+//
+//   var result = await QuearnRewarded.ShowAsync(unit);
+//   if (result.Rewarded) coins += result.Reward.Amount;
+//   else Debug.Log("No reward: " + result.Reason);
